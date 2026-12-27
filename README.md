@@ -1,4 +1,4 @@
-# 小鲸鱼的奇幻冒险
+<img width="922" height="430" alt="image" src="https://github.com/user-attachments/assets/bb1f0084-7a96-4a31-ad87-84bc9c010802" /># 小鲸鱼的奇幻冒险
 
 **测试服 · Windows x64 · 1–4 人联机共斗**
 
@@ -17,7 +17,7 @@
 
 直接启动原来的客户端。登录时游戏会检查测试服版本，按提示完成更新和重启即可。
 
-下载页提供 `SHA256SUMS.txt`，可用来核对压缩包是否完整。普通玩家版不附带角色制作工具和外部 AI 接入工具。
+下载页提供 `SHA256SUMS.txt`，可用来核对压缩包是否完整。外部 AI 接入工具查看AI接入端/agent.mjs。
 
 ## 遇到问题
 
